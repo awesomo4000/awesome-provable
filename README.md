@@ -125,6 +125,7 @@ development of machine-checked proofs.
        for all possible executions of a given program.
 * [Viper](https://www.pm.inf.ethz.ch/research/viper.html) : Viper (Verification Infrastructure for Permission-based Reasoning) is a language and suite of tools developed at ETH Zurich, providing an architecture on which new verification tools and prototypes can be developed simply and quickly. It comprises a novel intermediate verification language, also named Viper, and automatic verifiers for the language, as well as example front-end tools. The Viper toolset can be used to implement verification techniques for front-end programming languages via translations into the Viper language. ETH Zurich has built several verifiers on top of Viper, including the [Gobra](https://www.pm.inf.ethz.ch/research/gobra.html) verifier for Go, [Nagini](https://www.pm.inf.ethz.ch/research/nagini.html) for Python and [Prusti](https://www.pm.inf.ethz.ch/research/prusti.html) for Rust.
 * [Zean](https://github.com/okcontract/zean) : Zean translates Zig functions into executable Lean 4 models so their behavior can be proved. It reads Zig's analyzed intermediate representation (AIR) and turns supported functions into Lean program definitions, and Lean's `Std.WP` and `vcgen` then generate the memory proof obligations.
+* [ProofSpeed](https://github.com/nazeeh111/ProofSpeed) : Lean 4.36.0 proof-speed optimization tool that keeps the default checks and preserved the original proofs on 3 held-out projects.
 
 ## Projects
 
