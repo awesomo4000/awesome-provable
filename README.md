@@ -195,6 +195,7 @@ proofs are composable, allowing  components.
 * [Genode](http://genode.org/) : Genode is a novel OS architecture that is 
 able to master complexity by applying a strict organizational structure to all
  software components including device drivers, system services, and applications. 
+* [nyxsynth-pqc-x402-bench](https://github.com/NyxSynth/nyxsynth-pqc-x402-bench) : Open-source MIT audit surface pairing a 175-LOC TLA+ two-phase BFT formal safety specification (12,192 verified states, zero violations) with a zero-dependency Go 1.27 NIST FIPS 203/204 post-quantum cryptography and HTTP 402 settlement benchmark.
 
 ## Books
 * [The Little Prover](https://mitpress.mit.edu/books/little-prover)
