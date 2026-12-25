@@ -196,6 +196,10 @@ proofs are composable, allowing  components.
 able to master complexity by applying a strict organizational structure to all
  software components including device drivers, system services, and applications. 
 
+* [Proven](https://github.com/proven-api/Proven) : API framework for coding
+agents, built on Rattle. People approve contracts, an agent writes the handlers
+and proofs, and code that breaks a contract gets no release build.
+
 ## Books
 * [The Little Prover](https://mitpress.mit.edu/books/little-prover)
 The Little Prover introduces inductive proofs as a way to determine facts about
