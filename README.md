@@ -196,6 +196,8 @@ proofs are composable, allowing  components.
 able to master complexity by applying a strict organizational structure to all
  software components including device drivers, system services, and applications. 
 
+* [Neuramance Formal Compliance CLI & Playground](https://neuramancehq.github.io/formal-compliance-cli/) : Seven `%default total` QTT `0`-erased Idris 2 statutory compliance and exact-cent accounting kernels compiled via LLVM 24 to freestanding `0`-import Wasm64 modules, executable locally in the browser or via Node CLI with zero external dependencies. [[GitHub](https://github.com/NeuramanceHQ/formal-compliance-cli)]
+
 ## Books
 * [The Little Prover](https://mitpress.mit.edu/books/little-prover)
 The Little Prover introduces inductive proofs as a way to determine facts about
