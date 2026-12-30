@@ -196,6 +196,8 @@ proofs are composable, allowing  components.
 able to master complexity by applying a strict organizational structure to all
  software components including device drivers, system services, and applications. 
 
+* [Maraca](https://github.com/apenugon/maraca) : Open-source package manager, zero-Bazel native driver, and proof-verifying registry ([maraca.dev](https://maraca.dev)) for the formally verified Rattle language and AnTT proof assistant, verifying machine-checked proofs, zero-unsafe/capability invariants, and Ed25519 transparency-log attestations for 3,500+ packages.
+
 ## Books
 * [The Little Prover](https://mitpress.mit.edu/books/little-prover)
 The Little Prover introduces inductive proofs as a way to determine facts about
